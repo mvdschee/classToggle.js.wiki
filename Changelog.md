@@ -8,7 +8,7 @@
 ### v0.0.2 (29 Sep, 2017)
 - Supports multiple triggers to toggle
 - Rewritten to Typescript
-- added Demo, README, 
+- added Demo, README 
 
 ### v0.0.1 (24 Feb, 2016)
 - Initial release
