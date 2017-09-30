@@ -1,0 +1,14 @@
+# Changelog
+
+### v0.0.3 (30 Sep, 2017)
+- Updated README
+- Added license
+- Changed class name
+
+### v0.0.2 (29 Sep, 2017)
+- Supports multiple triggers to toggle
+- Rewritten to Typescript
+- added Demo, README, 
+
+### v0.0.1 (24 Feb, 2016)
+- Initial release
