@@ -1,5 +1,9 @@
 # Changelog
 
+### v0.0.5 (07 Oct, 2017)
+- Changed trigger ID to Class
+- Updated README
+
 ### v0.0.4 (02 Oct, 2017)
 - Changed trigger ID
 - Added inactive class (for animations triggered on close, but not while loading the page)
