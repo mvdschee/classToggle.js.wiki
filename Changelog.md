@@ -1,4 +1,10 @@
 # Changelog
+### v0.1.0 (27 Dec, 2018)
+- Changed `class` based trigger and execute to data attributes.
+- Updated README
+- Smaller `HTML` footprint for multiple triggers
+- Update to newer version of `JS`
+
 
 ### v0.0.5 (07 Oct, 2017)
 - Changed trigger ID to Class
